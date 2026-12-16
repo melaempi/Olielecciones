@@ -1,0 +1,10 @@
+DELETE FROM votos;
+DELETE FROM propuestas;
+DELETE FROM partido_atributos;
+DELETE FROM partidos;
+ALTER TABLE votos AUTO_INCREMENT = 1;
+ALTER TABLE propuestas AUTO_INCREMENT = 1;
+ALTER TABLE partidos AUTO_INCREMENT = 1;
+UPDATE personas SET ha_votado = 0;
+DELETE FROM intentos_login;
+UPDATE ajustes SET valor = 'propuestas' WHERE clave = 'fase';

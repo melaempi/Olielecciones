@@ -1,4 +1,4 @@
-<!-- informacion sobre tu partido, por ejemplo, si te lo rechazan y tienen que darte un mensaje --><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -8,6 +8,8 @@
 </head>
 <body>
   <nav>
+  <!-- Sara: #saludo lo rellena el JS con "Hola, <nombre>". Mantenerlo en el nav de todas las páginas (puede cambiar de sitio y de estilo, pero no de id). -->
+  <span id="saludo"></span>
   <a href="partidos.html">Partidos</a>
   <a href="mi-partido.html">Mi partido</a>
   <a href="resultados.html">Resultados</a>
@@ -15,12 +17,13 @@
   <button id="btn-salir" type="button">Salir</button>
 </nav>
   <h1>Mi partido</h1>
-  <!-- AMIGA: formulario para crear/editar el partido. Todo lo editable va DENTRO de #form-partido -->
+  <!-- Sara: formulario para crear/editar el partido. Todo lo editable va DENTRO de #form-partido -->
   <div id="aviso-estado" class="aviso"></div>
+  <!-- Sara: los textos de ayuda (placeholder) de los campos se pueden cambiar, pero cada campo debe seguir teniendo su placeholder. -->
   <form id="form-partido">
-    <p><label>Nombre: <input id="nombre" type="text" maxlength="60"></label></p>
-    <p><label>Lema: <input id="lema" type="text" maxlength="120"></label></p>
-    <p><label>Descripción:<br><textarea id="descripcion" rows="4" maxlength="1000"></textarea></label></p>
+    <p><label>Nombre: <input id="nombre" type="text" maxlength="60" placeholder="Nombre de partido"></label></p>
+    <p><label>Lema: <input id="lema" type="text" maxlength="120" placeholder="Lema del partido"></label></p>
+    <p><label>Descripción:<br><textarea id="descripcion" rows="4" maxlength="1000" placeholder="Describe tu partido"></textarea></label></p>
     <h3>Atributos (elige de 1 a 3)</h3>
     <div id="contenedor-atributos"></div>
     <h3>Propuestas (máx. 5)</h3>

@@ -36,9 +36,15 @@ async function cargar() {
   const d = await api('admin_partidos');
   FASE = d.fase;
   document.getElementById('select-fase').value = FASE;
-  const lista = document.getElementById('lista-pendientes');
-  lista.replaceChildren(...d.partidos.map(tarjetaAdmin));
-  if (!d.partidos.length) lista.append(el('p', '', 'Todavía no hay partidos presentados.'));
+  const grupos = { pendiente: 'pendientes', aprobado: 'aprobados', rechazado: 'rechazados' };
+  Object.entries(grupos).forEach(([estado, nombre]) => {
+    const del_grupo = d.partidos.filter(p => p.estado === estado);
+    const lista = document.getElementById('lista-' + nombre);
+    lista.replaceChildren(...del_grupo.map(tarjetaAdmin));
+    if (!del_grupo.length) lista.append(el('p', 'vacio', 'Ninguno.'));
+    const contador = document.getElementById('contador-' + nombre);
+    if (contador) contador.textContent = del_grupo.length;
+  });
   mensaje(FASE === 'propuestas' && d.pendientes > 0 ? d.pendientes + ' partido(s) pendientes de revisar.' : '', 'info');
 
   try {

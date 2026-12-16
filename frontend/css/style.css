@@ -8,3 +8,7 @@ nav a { margin-right: 1rem; }
 .partido-card, .admin-partido { border: 1px solid #ccc; padding: 1rem; margin: 1rem 0; border-radius: 6px; }
 .propuesta-fila { margin: .3rem 0; } .atributo { margin: .3rem 0; }
 textarea { width: 100%; box-sizing: border-box; }
+#saludo { margin-right: 1rem; font-weight: bold; }
+.estado-pendiente { border-left: 6px solid #e0b72f; }
+.estado-aprobado  { border-left: 6px solid #3fb27f; }
+.estado-rechazado { border-left: 6px solid #d6455d; }

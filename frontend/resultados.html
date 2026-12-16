@@ -1,5 +1,4 @@
-<!-- grafica con los resultados cuando acabe la votacion -->
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -9,6 +8,8 @@
 </head>
 <body>
   <nav>
+  <!-- Sara: #saludo lo rellena el JS con "Hola, <nombre>". Mantenerlo en el nav de todas las páginas (puede cambiar de sitio y de estilo, pero no de id). -->
+  <span id="saludo"></span>
   <a href="partidos.html">Partidos</a>
   <a href="mi-partido.html">Mi partido</a>
   <a href="resultados.html">Resultados</a>
@@ -17,7 +18,7 @@
 </nav>
   <h1>Resultados</h1>
   <p id="mensaje" hidden></p>
-  <!-- AMIGA: los dos canvas donde Chart.js dibuja las gráficas -->
+  <!-- Sara: los dos canvas donde Chart.js dibuja las gráficas -->
   <div style="max-width:600px"><canvas id="grafica-barras"></canvas></div>
   <div style="max-width:400px"><canvas id="grafica-circular"></canvas></div>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>

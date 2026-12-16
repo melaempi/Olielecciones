@@ -49,6 +49,8 @@ async function iniciar({ admin = false } = {}) {
   try {
     const yo = await api('yo');
     if (admin && yo.rol !== 'admin') { location.href = 'index.html'; return null; }
+    const saludo = document.getElementById('saludo');
+    if (saludo) saludo.textContent = 'Hola, ' + yo.nombre;
     document.querySelectorAll('.solo-admin').forEach(e => { e.hidden = yo.rol !== 'admin'; });
     const salir = document.getElementById('btn-salir');
     if (salir) salir.addEventListener('click', async () => {

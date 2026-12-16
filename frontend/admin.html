@@ -1,5 +1,4 @@
-<!-- login para los admins para poder revelar la votacion -->
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -9,6 +8,8 @@
 </head>
 <body>
   <nav>
+  <!-- Sara: #saludo lo rellena el JS con "Hola, <nombre>". Mantenerlo en el nav de todas las páginas (puede cambiar de sitio y de estilo, pero no de id). -->
+  <span id="saludo"></span>
   <a href="partidos.html">Partidos</a>
   <a href="mi-partido.html">Mi partido</a>
   <a href="resultados.html">Resultados</a>
@@ -27,8 +28,22 @@
   </select>
   <button id="btn-cambiar-fase" type="button">Cambiar fase</button>
 
-  <h2>Partidos</h2>
-  <div id="lista-pendientes"></div>
+  <!-- Sara: los partidos se reparten en TRES secciones según su estado. El JS rellena cada contenedor
+       (#lista-pendientes, #lista-aprobados, #lista-rechazados) y el número de cada título (#contador-...).
+       Pueden ser pestañas, acordeones o columnas, pero los 3 grupos deben verse separados y distintos.
+       Las tarjetas llevan la clase estado-pendiente / estado-aprobado / estado-rechazado para darles color. -->
+  <section id="seccion-pendientes">
+    <h2>Pendientes de revisar (<span id="contador-pendientes">0</span>)</h2>
+    <div id="lista-pendientes"></div>
+  </section>
+  <section id="seccion-aprobados">
+    <h2>Aprobados (<span id="contador-aprobados">0</span>)</h2>
+    <div id="lista-aprobados"></div>
+  </section>
+  <section id="seccion-rechazados">
+    <h2>Rechazados (<span id="contador-rechazados">0</span>)</h2>
+    <div id="lista-rechazados"></div>
+  </section>
 
   <h2>Votos (solo admins, hasta que reveléis)</h2>
   <div style="max-width:600px"><canvas id="grafica-barras"></canvas></div>

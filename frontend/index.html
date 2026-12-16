@@ -1,1 +1,21 @@
 <!-- pantlla de codigo y votacion -->
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elecciones</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Elecciones</h1>
+  <!-- AMIGA: pantalla de entrada. El JS espera #form-login, #input-codigo y #mensaje -->
+  <form id="form-login">
+    <label>Tu código: <input id="input-codigo" type="text" autocomplete="off"></label>
+    <button type="submit">Entrar</button>
+  </form>
+  <p id="mensaje" hidden></p>
+  <script src="js/comun.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

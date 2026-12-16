@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partidos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+  <a href="partidos.html">Partidos</a>
+  <a href="mi-partido.html">Mi partido</a>
+  <a href="resultados.html">Resultados</a>
+  <a href="admin.html" class="solo-admin" hidden>Admin</a>
+  <button id="btn-salir" type="button">Salir</button>
+</nav>
+  <h1>Partidos</h1>
+  <!-- AMIGA: el JS rellena #lista-partidos con una tarjeta (.partido-card) por partido, en orden aleatorio -->
+  <p id="aviso-fase" class="aviso"></p>
+  <div id="lista-partidos"></div>
+  <p id="mensaje" hidden></p>
+  <script src="js/comun.js"></script>
+  <script src="js/partidos.js"></script>
+</body>
+</html>

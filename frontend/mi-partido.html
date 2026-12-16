@@ -1,1 +1,35 @@
-<!-- informacion sobre tu partido, por ejemplo, si te lo rechazan y tienen que darte un mensaje -->
+<!-- informacion sobre tu partido, por ejemplo, si te lo rechazan y tienen que darte un mensaje --><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi partido</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+  <a href="partidos.html">Partidos</a>
+  <a href="mi-partido.html">Mi partido</a>
+  <a href="resultados.html">Resultados</a>
+  <a href="admin.html" class="solo-admin" hidden>Admin</a>
+  <button id="btn-salir" type="button">Salir</button>
+</nav>
+  <h1>Mi partido</h1>
+  <!-- AMIGA: formulario para crear/editar el partido. Todo lo editable va DENTRO de #form-partido -->
+  <div id="aviso-estado" class="aviso"></div>
+  <form id="form-partido">
+    <p><label>Nombre: <input id="nombre" type="text" maxlength="60"></label></p>
+    <p><label>Lema: <input id="lema" type="text" maxlength="120"></label></p>
+    <p><label>Descripción:<br><textarea id="descripcion" rows="4" maxlength="1000"></textarea></label></p>
+    <h3>Atributos (elige de 1 a 3)</h3>
+    <div id="contenedor-atributos"></div>
+    <h3>Propuestas (máx. 5)</h3>
+    <div id="lista-propuestas"></div>
+    <button id="btn-add-propuesta" type="button">+ Añadir propuesta</button>
+    <p><button type="submit">Guardar partido</button></p>
+  </form>
+  <p id="mensaje" hidden></p>
+  <script src="js/comun.js"></script>
+  <script src="js/mi-partido.js"></script>
+</body>
+</html>

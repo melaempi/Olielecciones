@@ -1,1 +1,40 @@
 <!-- login para los admins para poder revelar la votacion -->
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+  <a href="partidos.html">Partidos</a>
+  <a href="mi-partido.html">Mi partido</a>
+  <a href="resultados.html">Resultados</a>
+  <a href="admin.html" class="solo-admin" hidden>Admin</a>
+  <button id="btn-salir" type="button">Salir</button>
+</nav>
+  <h1>Panel de admin</h1>
+  <p id="mensaje" hidden></p>
+
+  <h2>Fase de la elección</h2>
+  <select id="select-fase">
+    <option value="propuestas">Propuestas</option>
+    <option value="votacion">Votación</option>
+    <option value="cerrada">Cerrada (resultados ocultos)</option>
+    <option value="resultados">Resultados públicos</option>
+  </select>
+  <button id="btn-cambiar-fase" type="button">Cambiar fase</button>
+
+  <h2>Partidos</h2>
+  <div id="lista-pendientes"></div>
+
+  <h2>Votos (solo admins, hasta que reveléis)</h2>
+  <div style="max-width:600px"><canvas id="grafica-barras"></canvas></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

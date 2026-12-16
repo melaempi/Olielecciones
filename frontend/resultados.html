@@ -1,1 +1,27 @@
 <!-- grafica con los resultados cuando acabe la votacion -->
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resultados</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+  <a href="partidos.html">Partidos</a>
+  <a href="mi-partido.html">Mi partido</a>
+  <a href="resultados.html">Resultados</a>
+  <a href="admin.html" class="solo-admin" hidden>Admin</a>
+  <button id="btn-salir" type="button">Salir</button>
+</nav>
+  <h1>Resultados</h1>
+  <p id="mensaje" hidden></p>
+  <!-- AMIGA: los dos canvas donde Chart.js dibuja las gráficas -->
+  <div style="max-width:600px"><canvas id="grafica-barras"></canvas></div>
+  <div style="max-width:400px"><canvas id="grafica-circular"></canvas></div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/resultados.js"></script>
+</body>
+</html>

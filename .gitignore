@@ -1,5 +1,5 @@
 backend/config.php
-db/nombres.txt
-db/codigos.txt
-db/insertar_personas.sql
+bd/nombres.txt
+bd/codigos.txt
+bd/insertar_personas.sql
 .DS_Store

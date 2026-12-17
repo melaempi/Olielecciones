@@ -1,4 +1,4 @@
-/* CSS mínimo de prueba.*/
+/* CSS mínimo de prueba. */
 body { font-family: sans-serif; max-width: 800px; margin: 1rem auto; padding: 0 1rem; }
 nav a { margin-right: 1rem; }
 .mensaje { padding: .5rem; margin: .5rem 0; border-radius: 4px; }
@@ -12,3 +12,8 @@ textarea { width: 100%; box-sizing: border-box; }
 .estado-pendiente { border-left: 6px solid #e0b72f; }
 .estado-aprobado  { border-left: 6px solid #3fb27f; }
 .estado-rechazado { border-left: 6px solid #d6455d; }
+.badge-estado { padding: .1rem .6rem; border-radius: 4px; font-size: .8em; font-weight: normal; }
+.badge-pendiente { background: #ffe27a; }
+.badge-aprobado  { background: #a8e6c1; }
+.badge-rechazado { background: #f5a3a3; }
+.vacio { color: #777; font-style: italic; }

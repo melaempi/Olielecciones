@@ -96,7 +96,7 @@ function dibujarGrafica(canvasId, tipo, datos) {
     type: tipo,
     data: {
       labels: datos.map(d => d.nombre),
-      datasets: [{ label: 'Votos', data: datos.map(d => d.votos), backgroundColor: datos.map((_, i) => COLORES[i % COLORES.length]) }],
+      datasets: [{ label: 'Votos', data: datos.map(d => d.votos), backgroundColor: datos.map((d, i) => d.blanco ? '#b0b7c0' : COLORES[i % COLORES.length]) }],
     },
     options: {
       plugins: { legend: { display: tipo !== 'bar' } },

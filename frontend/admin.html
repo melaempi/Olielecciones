@@ -45,10 +45,16 @@
     <div id="lista-rechazados"></div>
   </section>
 
-  <h2>Votos (solo admins, hasta que reveléis)</h2>
-  <div style="max-width:600px"><canvas id="grafica-barras"></canvas></div>
+  <!-- Sara: aquí NO hay gráficas a propósito (los resultados son sorpresa hasta revelarlos).
+       Solo dos listas de nombres: quién ha votado y quién no. El JS rellena los <ul> y los contadores. -->
+  <section id="seccion-participacion">
+    <h2>Participación</h2>
+    <h3>Han votado (<span id="contador-han-votado">0</span>)</h3>
+    <ul id="lista-han-votado"></ul>
+    <h3>Aún no han votado (<span id="contador-no-han-votado">0</span>)</h3>
+    <ul id="lista-no-han-votado"></ul>
+  </section>
 
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script src="js/comun.js"></script>
   <script src="js/admin.js"></script>
 </body>

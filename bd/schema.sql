@@ -53,7 +53,7 @@ CREATE TABLE propuestas (
 
 CREATE TABLE votos (
   id INT AUTO_INCREMENT PRIMARY KEY,
-  partido_id INT NOT NULL,
+  partido_id INT NULL,  -- NULL = voto en blanco
   FOREIGN KEY (partido_id) REFERENCES partidos(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
